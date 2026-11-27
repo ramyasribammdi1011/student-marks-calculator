@@ -1,0 +1,22 @@
+ALGORITHM: STUDENT MARKS CALCULATOR
+
+1. Start
+2. Display the main menu.
+3. Enter the user's choice.
+4. If choice is Add Student:
+   a. Enter student roll number.
+   b. Enter student name.
+   c. Enter five subject marks.
+   d. Calculate total marks.
+   e. Calculate percentage.
+   f. Determine grade.
+   g. Check Pass or Fail.
+   h. Display student result.
+5. If choice is Display:
+   Display all student records.
+6. If choice is Search:
+   Search student using roll number.
+7. If choice is Exit:
+   Stop the program.
+8. Repeat until Exit is selected.
+9. End.
